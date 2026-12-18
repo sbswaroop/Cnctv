@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/settingsOverlayRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E6070A0E"
+    android:clickable="true"
+    android:focusable="false"
+    android:orientation="horizontal"
+    android:padding="36dp">
+
+    <LinearLayout
+        android:id="@+id/settingsListColumn"
+        android:layout_width="520dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingBottom="16dp">
+
+            <ImageView
+                android:id="@+id/settingsBackBtn"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/bg_focus_pill"
+                android:contentDescription="Back"
+                android:focusable="true"
+                android:padding="2dp"
+                android:src="@drawable/ic_back" />
+
+            <TextView
+                android:id="@+id/settingsHeaderTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/google_sans"
+                android:text="Settings"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/settingsRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:descendantFocusability="afterDescendants" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/settingsDetailHint"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="56dp"
+        android:layout_weight="1"
+        android:fontFamily="@font/google_sans"
+        android:lineSpacingExtra="4dp"
+        android:textColor="#B8FFFFFF"
+        android:textSize="15sp" />
+
+</LinearLayout>

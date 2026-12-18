@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/numPadRoot"
+    android:layout_width="270dp"
+    android:layout_height="wrap_content"
+    android:layout_gravity="end|center_vertical"
+    android:layout_marginEnd="36dp"
+    android:background="#EE0E131B"
+    android:clickable="true"
+    android:focusable="false"
+    android:orientation="vertical"
+    android:padding="18dp">
+
+    <TextView
+        android:id="@+id/numPadDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:background="#26FFFFFF"
+        android:fontFamily="@font/google_sans"
+        android:gravity="center"
+        android:text="Enter Channel #"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/numPadPreview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="10dp"
+        android:ellipsize="end"
+        android:fontFamily="@font/google_sans"
+        android:gravity="center"
+        android:maxLines="1"
+        android:textColor="#B8FFFFFF"
+        android:textSize="13sp" />
+
+    <GridLayout
+        android:id="@+id/numPadGrid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="4" />
+</LinearLayout>

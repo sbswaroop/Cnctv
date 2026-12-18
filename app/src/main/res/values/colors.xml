@@ -1,0 +1,9 @@
+<resources>
+    <color name="tv_bg">#000000</color>
+    <color name="tv_focus_pill">#0A84FF</color>
+    <color name="tv_scrim_dark">#E60B0E13</color>
+    <color name="tv_text_primary">#FFFFFF</color>
+    <color name="tv_text_secondary">#B3FFFFFF</color>
+    <color name="tv_live_dot">#FF3B30</color>
+    <color name="tv_brand_red">#D32F2F</color>
+</resources>
